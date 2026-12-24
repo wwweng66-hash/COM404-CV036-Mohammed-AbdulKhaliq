@@ -1,0 +1,30 @@
+# Raw and processed dataset files (exceeds 50MB GitHub limit)
+data/raw/
+data/processed/
+*.h5
+*.h5.gz
+*.parquet
+*.npz
+*.npy
+
+# Trained model checkpoints
+models/
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
